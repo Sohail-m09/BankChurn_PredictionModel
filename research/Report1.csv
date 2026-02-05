@@ -1,0 +1,7 @@
+,Features,Mode,Count of Unique Values
+0,Surname,"0    Smith
+Name: Surname, dtype: object",2932
+1,Geography,"0    France
+Name: Geography, dtype: object",3
+2,Gender,"0    Male
+Name: Gender, dtype: object",2
