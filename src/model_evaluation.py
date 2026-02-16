@@ -1,6 +1,7 @@
 from config import Config
 from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.ensemble import RandomForestClassifier
+import pickle
 
 def model_evaluation(X_train, X_test, y_train, y_test):
     
